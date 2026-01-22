@@ -1,0 +1,106 @@
+/* Color Palette: Deep Slate (#2D3436), Soft Silver (#E0E0E0), Pure White (#FFFFFF) */
+:root {
+    --bg-page: #E0E0E0;      /* The new Light Grey background */
+    --bg-card: #FFFFFF;      /* White cards for contrast */
+    --header-dark: #2D3436;  /* Deep Charcoal */
+    --text-primary: #333333;
+    --text-muted: #636E72;
+    --border-color: #D1D1D1;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--header-dark);
+    color: #FFFFFF;
+    padding: 3rem 1rem;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #B2BEC3;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main {
+    background: var(--bg-card);
+    padding: 2.5rem;
+    border-radius: 15px;
+    /* This shadow creates depth against the light grey bg */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+}
+
+aside {
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    height: fit-content;
+}
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    background: var(--header-dark);
+    color: #B2BEC3;
+    margin-top: 60px;
+}
+
+/* Specific elements */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 1.5rem;
+    border: 4px solid var(--bg-page); /* Blends with the page bg */
+    filter: grayscale(100%);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #FAFAFA; /* Slightly off-white for the table */
+}
+
+th { 
+    background-color: #636E72; 
+    color: white; 
+    padding: 12px; 
+    text-align: left; 
+}
+
+td { 
+    border-bottom: 1px solid var(--border-color); 
+    padding: 12px; 
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .container { grid-template-columns: 1fr; }
+}
